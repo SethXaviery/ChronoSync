@@ -29,6 +29,9 @@ cd chronosync
 - `RecurringEvent` - inherits from `Event` and adds the repeat details
 - `Schedule` - keeps the list of events and has the main methods
 
+  ##UML
+  
+
 ## Project Structure
 
 ```text
