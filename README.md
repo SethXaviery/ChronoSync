@@ -15,8 +15,6 @@ ChronoSync is a Python-based scheduling module built with object-oriented progra
 
 •schedule recurring 
 
-  ## Features
-
 ### 1. Search (`schedule_search.py`)
 
 Finds events in a schedule.
