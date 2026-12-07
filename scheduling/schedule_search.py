@@ -9,9 +9,11 @@ from .schedule import Schedule
 from .utils.date_helpers import normalize_to_date
 
 
+
 class ScheduleSearch:
     """Provides date lookup, keyword search, and category/status filtering."""
 
+    
     @staticmethod
     def search_by_date(
         target_date: date | datetime, schedules: list[Schedule]
@@ -24,6 +26,7 @@ class ScheduleSearch:
             if sched.start_date.date() <= query_day <= sched.end_date.date()
         ]
 
+    
     @staticmethod
     def filter_by_category(
         category: str, schedules: list[Schedule]
@@ -36,6 +39,7 @@ class ScheduleSearch:
             sched for sched in schedules if sched.category.strip().lower() == normalized
         ]
 
+    
     @staticmethod
     def filter_by_status(
         status: ScheduleStatus, schedules: list[Schedule]
