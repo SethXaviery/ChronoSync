@@ -71,20 +71,16 @@ Handles events that repeat (daily, weekly, or monthly).
 | `RecurringEvent` | Inherits from `Event` and adds the repeat details |
 | `get_occurrences(start, end)` | Returns the dates the event repeats on |
 
-## Requirements
-• Python 3.10 or higher
+## OOP Concepts Implemented
 
-• No external libraries needed (uses only the Python standard library)
-
-## Installation
-git clone <your-repo-url>
-cd chronosync
-
-## Classes
-
-- `Event` - stores the details of an event
-- `RecurringEvent` - inherits from `Event` and adds the repeat details
-- `Schedule` - keeps the list of events and has the main methods
+| Concept | Where it is used |
+|---------|------------------|
+| Classes and Objects | Each part of the module is a class: `Event`, `Schedule`, `ScheduleManager`, `ConflictDetector`, `ScheduleSearch`, and `ScheduleStorage`. Objects are created in `main.py`, for example `schedule = Schedule()` and `meeting = Event(...)`. |
+| Abstraction | `ScheduleManager` gives simple methods like `create_event()`, `edit_event()`, and `cancel_event()`. The user does not need to know how conflict checking or saving works inside. |
+| Inheritance | `RecurringEvent` inherits from `Event`, so it reuses the event details (title, date, time, category, status) and only adds the repeat details. |
+| Encapsulation | The event details and the list of events are stored as private attributes (like `_events`) inside the `Event` and `Schedule` classes. They are changed only through methods. |
+| Polymorphism | `RecurringEvent` overrides a method of `Event` (for example `__str__`), so the same method call works for both normal and recurring events. |
+| Enums | `RecurrenceType` and `ScheduleStatus` hold the fixed set of allowed values for how often an event repeats and the status of an event. |
 
   ##UML
   
