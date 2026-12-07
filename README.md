@@ -171,15 +171,3 @@ print(schedule.search_by_date(datetime(2026, 12, 10)))
 schedule.save("schedule.json")
 ```
 
-## Running Demos & Unit Tests
-
-```bash
-# Run primary end-to-end verification demo
-python main.py
-
-# Run recurrence & conflict edge-case demo
-python examples/demo_recurring_and_conflicts.py
-
-# Run full unit test suite
-python -m unittest discover -s tests -v
-```
