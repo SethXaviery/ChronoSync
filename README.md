@@ -118,8 +118,6 @@ chronosync/
 ## How to run
 
 1. Install Python 3
-2. Download or clone this repository
-3. Run `[main file name].py`
 
 ### Steps
 
