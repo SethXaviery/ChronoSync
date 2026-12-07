@@ -49,6 +49,7 @@ class ScheduleSearch:
             raise TypeError("status must be a ScheduleStatus enum member.")
         return [sched for sched in schedules if sched.status == status]
 
+    
     @staticmethod
     def search_by_keyword(
         keyword: str, schedules: list[Schedule]
