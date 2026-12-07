@@ -171,3 +171,18 @@ print(schedule.search_by_date(datetime(2026, 12, 10)))
 schedule.save("schedule.json")
 ```
 
+## Group Information
+
+**Course:** Object-Oriented Programming
+
+**Section:** DS2A
+
+**Group:** 4 Scheduling Module (Chronosync)
+
+### Members
+
+- CALIMPON, Elsie Angela Tumampos
+- LOFRANCO, Seth Xaviery L.
+- MADORABLE, Iera Shane
+- OLE, Prince Argi R.
+- SOLLANO, Beatrice Mae M.
