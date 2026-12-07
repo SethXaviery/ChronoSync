@@ -1,6 +1,10 @@
 # ChronoSync
 ChronoSync is a Python-based scheduling module built with object-oriented programming. It lets users create, edit, and cancel schedules, set daily, weekly, or monthly recurring events, and get warned when events overlap. Users can also search schedules by date, filter them by category or status, and save or load their data from a file.
 
+**Group 4 (Section DS2A)**  
+**Members:** CALIMPON, Elsie Angela Tumampos • LOFRANCO, Seth Xaviery L. • MADORABLE, Iera Shane • OLE, Prince Argi R. • SOLLANO, Beatrice Mae M.
+
+
 ## Features
 
 - Create, edit, and cancel events
@@ -9,6 +13,15 @@ ChronoSync is a Python-based scheduling module built with object-oriented progra
 - Search by date
 - Filter by category or status
 - Save and load data from a file
+
+## Requirements
+• Python 3.10 or higher
+
+• No external libraries needed (uses only the Python standard library)
+
+## Installation
+git clone <your-repo-url>
+cd chronosync
 
 ## Classes
 
