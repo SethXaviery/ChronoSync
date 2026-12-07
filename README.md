@@ -115,6 +115,63 @@ chronosync/
 └── README.md
 ```
 
+## Installation and Setup
+
+### Requirements
+
+- Python 3
+- No extra libraries needed
+
+### Steps
+
+1. Clone the repository
+
+   ```bash
+   git clone <your-repo-url>
+   ```
+
+2. Go to the project folder
+
+   ```bash
+   cd chronosync
+   ```
+
+## How to Use
+
+### Run the demo program
+
+From inside the `chronosync` folder, run:
+
+```bash
+python main.py
+```
+
+This runs every feature and prints the results to the terminal.
+
+### Run the unit tests
+
+```bash
+python -m unittest discover
+```
+
+### Use the module in your own code
+
+Create a Python file inside the `chronosync` folder, then import the classes you need:
+
+```python
+from datetime import datetime
+from scheduling.schedule import Event, Schedule
+
+schedule = Schedule()
+
+meeting = Event("Group Meeting", datetime(2026, 12, 10, 9, 0), datetime(2026, 12, 10, 10, 0))
+schedule.add_event(meeting)
+
+print(schedule.search_by_date(datetime(2026, 12, 10)))
+
+schedule.save("schedule.json")
+```
+
 ## Running Demos & Unit Tests
 
 ```bash
