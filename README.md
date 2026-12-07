@@ -1,18 +1,71 @@
 # ChronoSync
 ChronoSync is a Python-based scheduling module built with object-oriented programming. It lets users create, edit, and cancel schedules, set daily, weekly, or monthly recurring events, and get warned when events overlap. Users can also search schedules by date, filter them by category or status, and save or load their data from a file.
 
-**Group 4 (Section DS2A)**  
-**Members:** CALIMPON, Elsie Angela Tumampos • LOFRANCO, Seth Xaviery L. • MADORABLE, Iera Shane • OLE, Prince Argi R. • SOLLANO, Beatrice Mae M.
-
-
 ## Features
 
-- Create, edit, and cancel events
-- Conflict detection (warns when two events overlap)
-- Recurring events (daily, weekly, monthly)
-- Search by date
-- Filter by category or status
-- Save and load data from a file
+•schedule search
+•schedule conflict
+•schedule manager
+•schedule storage
+•schedule recurring 
+
+  ## Features
+
+### 1. Search (`schedule_search.py`)
+
+Finds events in a schedule.
+
+| Method | Description |
+|--------|-------------|
+| `search_by_date(date)` | Returns all events on a given date |
+| `filter_by_category(category)` | Returns events in a given category |
+| `filter_by_status(status)` | Returns events with a given status |
+
+### 2. Conflict (`conflict_detector.py`)
+
+Warns when two events overlap.
+
+| Method | Description |
+|--------|-------------|
+| `has_conflict(event)` | Checks if an event overlaps with an existing event |
+| `get_conflicts(event)` | Returns the list of events that overlap with the given event |
+
+### 3. Manager (`schedule_manager.py`)
+
+Handles the main actions on events.
+
+| Method | Description |
+|--------|-------------|
+| `create_event(...)` | Creates a new event and warns if it conflicts with another |
+| `edit_event(event_id, **changes)` | Edits an existing event |
+| `cancel_event(event_id)` | Cancels an event |
+
+### 4. Schedule (`schedule.py`)
+
+Stores the details of an event and keeps the list of events.
+
+| Class | Description |
+|-------|-------------|
+| `Event` | Stores the details of an event (title, date, time, category, status) |
+| `Schedule` | Keeps the list of events |
+
+### 5. Storage (`schedule_storage.py`)
+
+Saves and loads the schedule data from a file.
+
+| Method | Description |
+|--------|-------------|
+| `save(schedule, filename)` | Saves the schedule to a file |
+| `load(filename)` | Loads a schedule from a file |
+
+### 6. Recurring (`recurring_schedule.py`)
+
+Handles events that repeat (daily, weekly, or monthly).
+
+| Class / Method | Description |
+|----------------|-------------|
+| `RecurringEvent` | Inherits from `Event` and adds the repeat details |
+| `get_occurrences(start, end)` | Returns the dates the event repeats on |
 
 ## Requirements
 • Python 3.10 or higher
