@@ -4,9 +4,15 @@ ChronoSync is a Python-based scheduling module built with object-oriented progra
 ## Features
 
 •schedule search
+
 •schedule conflict
+
 •schedule manager
+
+•schedule
+
 •schedule storage
+
 •schedule recurring 
 
   ## Features
