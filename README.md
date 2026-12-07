@@ -115,12 +115,11 @@ chronosync/
 └── README.md
 ```
 
-## Installation and Setup
+## How to run
 
-### Requirements
-
-- Python 3
-- No extra libraries needed
+1. Install Python 3
+2. Download or clone this repository
+3. Run `[main file name].py`
 
 ### Steps
 
