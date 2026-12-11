@@ -168,6 +168,35 @@ print(schedule.search_by_date(datetime(2026, 12, 10)))
 
 schedule.save("schedule.json")
 ```
+## Sample Output
+
+Output of `python main.py`:
+
+```
+===== CHRONOSYNC TEST =====
+
+1. SEARCH
+Events on 2026-12-10: 2
+Events in category "School": 2
+
+2. CONFLICT
+WARNING: "DS2A Class" overlaps with "Group Meeting"
+
+3. MANAGER
+Event added: Group Meeting
+Event edited: Group Meeting
+Event cancelled: Group Meeting
+
+4. SCHEDULE
+Total events: 2
+
+5. STORAGE
+Schedule saved to schedule.json
+Schedule loaded from schedule.json
+
+6. RECURRING
+Weekly event: 4 occurrences
+```
 
 ## Group Information
 
