@@ -82,7 +82,78 @@ Handles events that repeat (daily, weekly, or monthly).
 | Polymorphism | `RecurringEvent` overrides a method of `Event` (for example `__str__`), so the same method call works for both normal and recurring events. |
 | Enums | `RecurrenceType` and `ScheduleStatus` hold the fixed set of allowed values for how often an event repeats and the status of an event. |
 
-  ##UML
+## UML Class Diagram
+
+```mermaid
+classDiagram
+    class ScheduleManager {
+        -List~Schedule~ schedules
+        +add_schedule(schedule)
+        +update_schedule(schedule_id)
+        +delete_schedule(schedule_id)
+        +get_schedules()
+    }
+
+    class Schedule {
+        -int schedule_id
+        -String title
+        -String description
+        -DateTime start_date
+        -DateTime end_date
+        -String category
+        -ScheduleStatus status
+        +create_schedule()
+        +edit_schedule()
+        +cancel_schedule()
+    }
+
+    class RecurringSchedule {
+        -RecurrenceType recurrence_type
+        -int recurrence_interval
+        -Date recurrence_end_date
+        +set_recurrence()
+        +generate_recurrence()
+    }
+
+    class ScheduleStorage {
+        -String file_path
+        -String file_format
+        +save_data(schedules)
+        +load_data()
+    }
+
+    class ConflictDetector {
+        +check_conflict(schedule)
+        +detect_overlap(schedule1, schedule2)
+    }
+
+    class ScheduleSearch {
+        +search_by_date(date)
+        +filter_by_category(category)
+        +filter_by_status(status)
+    }
+
+    class RecurrenceType {
+        <<enumeration>>
+        DAILY
+        WEEKLY
+        MONTHLY
+    }
+
+    class ScheduleStatus {
+        <<enumeration>>
+        SCHEDULED
+        CANCELLED
+    }
+
+    ScheduleManager "1" o-- "*" Schedule
+    ScheduleManager ..> ScheduleStorage
+    ScheduleManager ..> ConflictDetector
+    ScheduleManager ..> ScheduleSearch
+    RecurringSchedule --|> Schedule
+    RecurringSchedule --> RecurrenceType
+    Schedule --> ScheduleStatus
+```
   
 
 ## Project Structure
