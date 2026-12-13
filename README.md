@@ -195,7 +195,7 @@ chronosync/
 1. Clone the repository
 
    ```bash
-   git clone <your-repo-url>
+   git clone <(https://github.com/SethXaviery/ChronoSync)>
    ```
 
 2. Go to the project folder
