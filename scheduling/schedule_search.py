@@ -1,4 +1,6 @@
+
 """ScheduleSearch service for querying and filtering schedules."""
+
 
 from __future__ import annotations
 
